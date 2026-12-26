@@ -2,31 +2,31 @@
  "apps": {
   "BL6STCwGBpV6GQJbLbb9": {
    "v": "1795359314640-66616b2b",
-   "code": "baaf312ef717ad9cf533eaacb6715f5ea74ff734",
+   "code": "00020c4c302baf96e5f72259d38dbe2fb5fc6c7a",
    "pkg": "iq.sora3a.menu.rbl6stcwgbpv6gqjblbb9",
    "url": "https://github.com/qaesartools-web/sora3a-rest2/releases/download/menu-apps/sora3a-menu-BL6STCwGBpV6GQJbLbb9.apk",
-   "ver": 500099,
+   "ver": 500101,
    "cert": "e52b503c9268fafb14ccd1ff1a544fdcf1f21fc8b8f085cc1ffb62cf35b4d5e4"
   },
   "JNPvD5mSXcXZsFYfdxmS": {
    "v": "1796560123310-afb910ef",
-   "code": "baaf312ef717ad9cf533eaacb6715f5ea74ff734",
+   "code": "00020c4c302baf96e5f72259d38dbe2fb5fc6c7a",
    "pkg": "iq.sora3a.menu.rjnpvd5msxcxzsfyfdxms",
    "url": "https://github.com/qaesartools-web/sora3a-rest2/releases/download/menu-apps/sora3a-menu-JNPvD5mSXcXZsFYfdxmS.apk",
-   "ver": 500099,
+   "ver": 500101,
    "cert": "e52b503c9268fafb14ccd1ff1a544fdcf1f21fc8b8f085cc1ffb62cf35b4d5e4"
   },
   "Tn5DUcohx9R3ZkaBRoA16BGqFhg1": {
    "v": "1798162250755-66616b2b",
-   "code": "baaf312ef717ad9cf533eaacb6715f5ea74ff734",
+   "code": "00020c4c302baf96e5f72259d38dbe2fb5fc6c7a",
    "pkg": "iq.sora3a.menu.rtn5ducohx9r3zkabroa16bgqfhg1",
    "url": "https://github.com/qaesartools-web/sora3a-rest2/releases/download/menu-apps/sora3a-menu-Tn5DUcohx9R3ZkaBRoA16BGqFhg1.apk",
-   "ver": 500099,
+   "ver": 500101,
    "cert": "e52b503c9268fafb14ccd1ff1a544fdcf1f21fc8b8f085cc1ffb62cf35b4d5e4"
   }
  },
  "general": {
-  "ver": 139,
+  "ver": 142,
   "url": "https://github.com/qaesartools-web/sora3a-rest2/releases/download/menu-android/sora3a-menu.apk"
  }
 }
